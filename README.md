@@ -13,15 +13,17 @@ Based on everything we've built together, I would make the README approximately 
 
 > A full-stack Machine Learning web application for Iris flower species classification using multiple Machine Learning algorithms, FastAPI, SQLite, and a responsive frontend.
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+<![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/MarinaMossa111/iris-flower-classification?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/MarinaMossa111/iris-flower-classification?style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/MarinaMossa111/iris-flower-classification?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/MarinaMossa111/iris-flower-classification?style=for-the-badge)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?logo=fastapi&logoColor=white)
-
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
-
-![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
-
-![License](https://img.shields.io/badge/License-MIT-green)
+</p>
 ---
 
 # 📖 Overview
