@@ -118,7 +118,7 @@ iris-flower-classification/
 ## 🏠 Home Page
 
 <p align="center">
-<img src="assets/frontend.png" width="900">
+<img width="960" height="440" alt="frontend" src="https://github.com/user-attachments/assets/cc29a238-cc39-42df-b2eb-fb0bbfbe8223" width="900">
 </p>
 
 ---
@@ -126,15 +126,20 @@ iris-flower-classification/
 ## 🌸 Prediction Result
 
 <p align="center">
-<img src="assets/result_frontend.png" width="900">
-</p>
+<img width="960" height="443" alt="prediction_result" src="https://github.com/user-attachments/assets/f8106698-e1c5-4cc7-8b40-6e6b011c0f9f" />
 
+<img width="960" height="437" alt="resultforanothermodels_frontend" src="https://github.com/user-attachments/assets/44a09fd1-efe2-4fda-aec6-4ccb05847bdc" />
+
+</p>
 ---
 
 ## 📖 Swagger Documentation
 
 <p align="center">
-<img src="assets/main_swagger.png" width="900">
+  <img width="648" height="399" alt="Screenshot 2026-07-22 011038" src="https://github.com/user-attachments/assets/b961ea37-0d93-4cd1-9667-dde193034955" />
+
+
+
 </p>
 
 ---
@@ -142,7 +147,7 @@ iris-flower-classification/
 ## 🔍 Prediction API
 
 <p align="center">
-<img src="assets/results_swagger.png" width="900">
+<img width="644" height="347" alt="results_swagger" src="https://github.com/user-attachments/assets/bc43381c-73f2-4337-9cb9-21928327c219" />
 </p>
 
 ---
@@ -217,21 +222,9 @@ please refer to:
 
 # 👨‍💻 Author
 
-**Your Name**
+**Marin Mossa**
 
 Computer Science & Artificial Intelligence Graduate
 
-* LinkedIn: [https://linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-* GitHub: [https://github.com/your-username](https://github.com/your-username)
-
----
-
-## My suggestion
-
-I would keep:
-
-- **`README.md`** → Around **250–350 lines** with the content above.
-- **`DOCUMENTATION.md`** → Everything we've written together (your detailed sections).
-
-This gives your repository a clean, professional first impression while preserving all the in-depth technical documentation for readers who want to explore the implementation.
-```
+* LinkedIn: [https://linkedin.com/in/your-profile](https://www.linkedin.com/in/marina-mossa-9480a5284/)
+* GitHub: [https://github.com/your-username](https://github.com/MarinaMossa111)
