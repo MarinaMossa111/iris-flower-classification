@@ -1,30 +1,45 @@
-Absolutely. In fact, **this is what I would recommend** for your repository.
-
-The README should **sell the project**, while `DOCUMENTATION.md` should **explain the project**.
-
-Based on everything we've built together, I would make the README approximately **250–400 lines** and structure it like this:
-
----
-
-# README.md
-
-````markdown
 # 🌸 Iris Flower Classification System
 
 > A full-stack Machine Learning web application for Iris flower species classification using multiple Machine Learning algorithms, FastAPI, SQLite, and a responsive frontend.
 
-<![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
 ![GitHub last commit](https://img.shields.io/github/last-commit/MarinaMossa111/iris-flower-classification?style=for-the-badge)
 ![GitHub repo size](https://img.shields.io/github/repo-size/MarinaMossa111/iris-flower-classification?style=for-the-badge)
-![GitHub stars](https://img.shields.io/github/stars/MarinaMossa111/iris-flower-classification?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/MarinaMossa111/iris-flower-classification?style=for-the-badge)
 
-</p>
 ---
+
+## 📑 Table of Contents
+
+- [Overview](#-overview)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Machine Learning Models](#-machine-learning-models)
+- [Application Preview](#-application-preview)
+- [Installation](#-installation)
+- [API Endpoints](#-api-endpoints)
+- [Future Improvements](#-future-improvements)
+- [Documentation](#-documentation)
+- [Author](#-author)
+
+---
+
+# 📖 Overview
+
+The Iris Flower Classification System is an end-to-end Machine Learning application that predicts Iris flower species using multiple supervised learning algorithms.
+
+The project demonstrates the complete Machine Learning deployment workflow, including:
+
+- Data preprocessing
+- Model training and evaluation
+- REST API development with FastAPI
+- Interactive Swagger documentation
+- Responsive web frontend
+- SQLite prediction history
+- Real-time predictions
 
 # 📖 Overview
 
@@ -208,12 +223,6 @@ Computer Science & Artificial Intelligence Graduate
 
 * LinkedIn: [https://linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
 * GitHub: [https://github.com/your-username](https://github.com/your-username)
-
----
-
-# ⭐ If you found this project useful, consider giving it a star!
-
-```
 
 ---
 
