@@ -13,12 +13,15 @@ Based on everything we've built together, I would make the README approximately 
 
 > A full-stack Machine Learning web application for Iris flower species classification using multiple Machine Learning algorithms, FastAPI, SQLite, and a responsive frontend.
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-green)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange)
-![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 
+![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?logo=fastapi&logoColor=white)
+
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
+
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
+
+![License](https://img.shields.io/badge/License-MIT-green)
 ---
 
 # 📖 Overview
