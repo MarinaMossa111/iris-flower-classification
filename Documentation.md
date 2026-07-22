@@ -2341,7 +2341,7 @@ http://127.0.0.1:8000
 
 # 📸 Screenshots
 
-To improve the presentation of the project, include screenshots inside the `screenshots/` directory.
+To improve the presentation of the project, include screenshots inside the `assests/` directory.
 
 Suggested screenshots include:
 
@@ -2433,7 +2433,6 @@ The following screenshots showcase the user interface, prediction workflow, Mach
 These images provide an overview of the application's functionality without requiring users to run the project locally.
 
 ---
-
 # 🏠 Home Page
 
 The application features a clean, modern, and responsive interface where users can:
@@ -2444,7 +2443,7 @@ The application features a clean, modern, and responsive interface where users c
 - Receive instant prediction results
 
 <p align="center">
-  <img src="assets/frontend.png" alt="Frontend Interface" width="900">
+  <img width="960" height="440" alt="frontend" src="https://github.com/user-attachments/assets/cc29a238-cc39-42df-b2eb-fb0bbfbe8223" width="900">
 </p>
 
 ---
@@ -2460,7 +2459,7 @@ After submitting the flower measurements, the frontend communicates with the Fas
 The prediction is displayed dynamically without refreshing the page.
 
 <p align="center">
-  <img src="assets/result_frontend.png" alt="Prediction Result" width="900">
+   <img width="960" height="443" alt="prediction_result" src="https://github.com/user-attachments/assets/f8106698-e1c5-4cc7-8b40-6e6b011c0f9f" />
 </p>
 
 ---
@@ -2481,22 +2480,13 @@ The supported models include:
 Example prediction results for different models:
 
 <p align="center">
-  <img src="assets/result_logistic_regression.png" alt="Logistic Regression Prediction" width="850">
-</p>
+  <img width="960" height="443" alt="prediction_result" src="https://github.com/user-attachments/assets/f8106698-e1c5-4cc7-8b40-6e6b011c0f9f" />
+
 
 <p align="center">
-  <img src="assets/result_decision_tree.png" alt="Decision Tree Prediction" width="850">
+  <img width="960" height="437" alt="resultforanothermodels_frontend" src="https://github.com/user-attachments/assets/44a09fd1-efe2-4fda-aec6-4ccb05847bdc" />
 </p>
 
-<p align="center">
-  <img src="assets/result_knn.png" alt="KNN Prediction" width="850">
-</p>
-
-<p align="center">
-  <img src="assets/result_random_forest.png" alt="Random Forest Prediction" width="850">
-</p>
-
-> **Note:** If all four prediction results are combined into a single comparison image, replace the four screenshots above with one image for a cleaner presentation.
 
 ---
 
@@ -2513,7 +2503,7 @@ The documentation enables developers to:
 - Test the application without external tools such as Postman
 
 <p align="center">
-  <img src="assets/main_swagger.png" alt="Swagger Documentation" width="900">
+   <img width="648" height="399" alt="Screenshot 2026-07-22 011038" src="https://github.com/user-attachments/assets/b961ea37-0d93-4cd1-9667-dde193034955" />
 </p>
 
 ---
@@ -2525,8 +2515,7 @@ The `/predict` endpoint accepts flower measurements and the selected Machine Lea
 Example API response displayed in Swagger UI:
 
 <p align="center">
-  <img src="assets/results_swagger.png" alt="Prediction API Response" width="900">
-</p>
+  <img width="644" height="347" alt="results_swagger" src="https://github.com/user-attachments/assets/bc43381c-73f2-4337-9cb9-21928327c219" />
 
 ---
 
@@ -2755,4 +2744,3 @@ Feel free to connect or reach out for questions, suggestions, or collaboration o
 
 - LinkedIn: https://linkedin.com/in/your-profile
 - GitHub: https://github.com/your-username
-- Email: 
